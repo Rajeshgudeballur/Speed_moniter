@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "728603712468",
+    "firebase_url": "https://speed-monitor-60282-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "speed-monitor-60282",
+    "storage_bucket": "speed-monitor-60282.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:728603712468:android:c064f80e8eec95ec325441",
+        "android_client_info": {
+          "package_name": "com.example.speed_moniter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXmJp55K0gueiTwO0Dk72USAcyqTgEsxg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
